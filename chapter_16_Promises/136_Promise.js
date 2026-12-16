@@ -8,6 +8,8 @@ let order = new Promise(function (resolve, reject) {
     }
 })
 
+//playwright - goto(),getTitle
+
 //Register success handler
 order.then(function (data) {
     console.log(data)
