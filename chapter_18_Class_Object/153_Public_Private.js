@@ -1,4 +1,5 @@
 //private - # - Hidden data
+//typescript - private
 
 class Credentials{
     #apiKey//Private variable which are not accessed outside a class
