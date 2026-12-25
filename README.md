@@ -37,6 +37,8 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 | [chapter_18_Class_Object](chapter_18_Class_Object/) | Classes & Objects | `149_Class_Object.js` – class, constructor, attributes, methods, `new`<br>`150_Parameterized_Constructor.js` – constructor with parameters & `this`<br>`151_Real_Usage.js` – `Testcase` class with `display` method<br>`152_IQ.js` – interview Q: `Browser` class, constructor runs per object<br>`153_Public_Private.js` – public vs private `#` fields<br>`154_Static.js` – `static` fields & methods, called on the class<br>`155_Static.js` – static `nationality` accessed via class name |
 | [chapter_19_Encapsulation](chapter_19_Encapsulation/) | Encapsulation | `156_Encap.js` – private `#balance` with `deposit`/`getBalance`<br>`157_Real.js` – private fields with getters, public `parent`<br>`158_Encap_Bank.js` – bank account with guarded `setBalance` |
 | [chapter_20_Inheritance](chapter_20_Inheritance/) | Inheritance | `159_Single_Inheritance.js` – `extends` a `BasePage`<br>`160_Multiple_Inheritance.js` – JS allows only a single `extends`<br>`161_MultiLevel_Inheritance.js` – `BasePage` → `AuthPage` → `AdminPage`<br>`162_Hierarchial_Inheritance.js` – many classes extend one parent |
+| [chapter_21_Polymorphism](chapter_21_Polymorphism/) | Polymorphism | `163_Method_Overriding.js` – child class overrides parent `setup`<br>`164_IQ.js` – interview Q: `super()` vs `super.method()`<br>`165_PageObjectModel.js` – overridden `verify` across page objects |
+| [chapter_22_Typescript_Basics](chapter_22_Typescript_Basics/) | TypeScript basics | `166_Welcome.js` – untyped `add` accepts strings too<br>`167_Welcome.ts` – type annotations catch wrong argument types |
 
 ## Extras
 
@@ -46,4 +48,5 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 
 ```bash
 node chapter_01_Basics/01_Basics.js
+node chapter_22_Typescript_Basics/167_Welcome.ts  # Node 23.6+ runs .ts directly
 ```
