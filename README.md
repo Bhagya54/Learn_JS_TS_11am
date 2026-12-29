@@ -38,8 +38,8 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 | [chapter_19_Encapsulation](chapter_19_Encapsulation/) | Encapsulation | `156_Encap.js` – private `#balance` with `deposit`/`getBalance`<br>`157_Real.js` – private fields with getters, public `parent`<br>`158_Encap_Bank.js` – bank account with guarded `setBalance` |
 | [chapter_20_Inheritance](chapter_20_Inheritance/) | Inheritance | `159_Single_Inheritance.js` – `extends` a `BasePage`<br>`160_Multiple_Inheritance.js` – JS allows only a single `extends`<br>`161_MultiLevel_Inheritance.js` – `BasePage` → `AuthPage` → `AdminPage`<br>`162_Hierarchial_Inheritance.js` – many classes extend one parent |
 | [chapter_21_Polymorphism](chapter_21_Polymorphism/) | Polymorphism | `163_Method_Overriding.js` – child class overrides parent `setup`<br>`164_IQ.js` – interview Q: `super()` vs `super.method()`<br>`165_PageObjectModel.js` – overridden `verify` across page objects |
-| [chapter_22_Typescript_Basics](chapter_22_Typescript_Basics/) | TypeScript basics | `166_Welcome.js` – untyped `add` accepts strings too<br>`167_Welcome.ts` – type annotations catch wrong argument types<br>`168_TS_Part1.ts` – typed parameter & `void` return<br>`169_TS_Part2.ts` – primitives, arrays, `any` vs `unknown`, typed arrow fn & object<br>`170_TS_Part3.ts` – `void` vs `never` return types<br>`171_IQ.ts` – interview Q: typed test helper functions<br>`172_IQ.ts` – interview Q: filter failed status codes from `number[]` |
-| [chapter_23_Interfaces](chapter_23_Interfaces/) | Interfaces | `173_Interface.ts` – `interface` to shape test case objects |
+| [chapter_22_Typescript_Basics](chapter_22_Typescript_Basics/) | TypeScript basics | `166_Welcome.js` – untyped `add` accepts strings too<br>`167_Welcome.ts` – type annotations catch wrong argument types<br>`168_TS_Part1.ts` – typed parameter & `void` return<br>`169_TS_Part2.ts` – primitives, arrays, `any` vs `unknown` (`any` compiles but crashes at runtime), typed arrow fn & object<br>`170_TS_Part3.ts` – `void` vs `never` return types<br>`171_IQ.ts` – interview Q: typed test helper functions<br>`172_IQ.ts` – interview Q: filter failed status codes from `number[]` |
+| [chapter_23_Interfaces](chapter_23_Interfaces/) | Interfaces | `173_Interface.ts` – `interface Testcase` (`id`, `name`, `status`, `duration`) to type test case objects |
 
 ## Extras
 
@@ -50,4 +50,5 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 ```bash
 node chapter_01_Basics/01_Basics.js
 node chapter_22_Typescript_Basics/167_Welcome.ts  # Node 23.6+ runs .ts directly
+node chapter_23_Interfaces/173_Interface.ts
 ```

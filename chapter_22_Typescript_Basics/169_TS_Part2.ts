@@ -16,7 +16,7 @@ console.log(number[1])
 //any(better to avoid)
 let anything: any = "hello"
 anything = 34;
-//console.log(anything.toUpperCase())
+console.log(anything.toUpperCase()) //no compile error because of any, but crashes at runtime: anything is now a number
 
 //unknown - safer than any
 let unknownVal: unknown = "hello"
