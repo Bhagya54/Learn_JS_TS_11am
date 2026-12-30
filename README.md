@@ -39,7 +39,8 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 | [chapter_20_Inheritance](chapter_20_Inheritance/) | Inheritance | `159_Single_Inheritance.js` – `extends` a `BasePage`<br>`160_Multiple_Inheritance.js` – JS allows only a single `extends`<br>`161_MultiLevel_Inheritance.js` – `BasePage` → `AuthPage` → `AdminPage`<br>`162_Hierarchial_Inheritance.js` – many classes extend one parent |
 | [chapter_21_Polymorphism](chapter_21_Polymorphism/) | Polymorphism | `163_Method_Overriding.js` – child class overrides parent `setup`<br>`164_IQ.js` – interview Q: `super()` vs `super.method()`<br>`165_PageObjectModel.js` – overridden `verify` across page objects |
 | [chapter_22_Typescript_Basics](chapter_22_Typescript_Basics/) | TypeScript basics | `166_Welcome.js` – untyped `add` accepts strings too<br>`167_Welcome.ts` – type annotations catch wrong argument types<br>`168_TS_Part1.ts` – typed parameter & `void` return<br>`169_TS_Part2.ts` – primitives, arrays, `any` vs `unknown` (`any` compiles but crashes at runtime), typed arrow fn & object<br>`170_TS_Part3.ts` – `void` vs `never` return types<br>`171_IQ.ts` – interview Q: typed test helper functions<br>`172_IQ.ts` – interview Q: filter failed status codes from `number[]` |
-| [chapter_23_Interfaces](chapter_23_Interfaces/) | Interfaces | `173_Interface.ts` – `interface Testcase` (`id`, `name`, `status`, `duration`) to type test case objects |
+| [chapter_23_Interfaces](chapter_23_Interfaces/) | Interfaces | `173_Interface.ts` – `interface Testcase` (`id`, `name`, `status`, `duration`) to type test case objects<br>`174_InterfaceWithOptionalProp.ts` – optional `?` properties<br>`175_InterfaceWithReadonlyProp.ts` – `readonly` vs optional properties<br>`176_InterfaceWithReadonlyProp.ts` – `readonly` property holding a `readonly` array<br>`177_InterfaceWithMethods.ts` – method signatures for a calculator object<br>`178_Hooks.ts` – function-type interface for before/after test hooks<br>`179_BugReport.ts` – typed bug report objects with a `string[]` of steps<br>`180_RealExample.ts` – page interfaces that `extends` a `BasePage`<br>`181_Interface_Class.ts` – class that `implements` an interface |
+| [chapter_24_Enum](chapter_24_Enum/) | Enums | `182_Enum.ts` – string enum for test status<br>`183_Enum.ts` – numeric enum, string enum for environment URLs, merged enum declarations<br>`184_Enum_Fn.ts` – enum as a function parameter type (HTTP methods)<br>`185_Enum.ts` – `switch` on a `Browser` enum to launch a browser |
 
 ## Extras
 
@@ -51,4 +52,11 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 node chapter_01_Basics/01_Basics.js
 node chapter_22_Typescript_Basics/167_Welcome.ts  # Node 23.6+ runs .ts directly
 node chapter_23_Interfaces/173_Interface.ts
+```
+
+Node's built-in TypeScript support only strips types, so files that use `enum` (chapter 24) need to be compiled first. This needs the TypeScript compiler (`npm install -g typescript`):
+
+```bash
+tsc --ignoreConfig --target esnext --outDir dist chapter_24_Enum/185_Enum.ts
+node dist/185_Enum.js
 ```
