@@ -41,6 +41,8 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 | [chapter_22_Typescript_Basics](chapter_22_Typescript_Basics/) | TypeScript basics | `166_Welcome.js` – untyped `add` accepts strings too<br>`167_Welcome.ts` – type annotations catch wrong argument types<br>`168_TS_Part1.ts` – typed parameter & `void` return<br>`169_TS_Part2.ts` – primitives, arrays, `any` vs `unknown` (`any` compiles but crashes at runtime), typed arrow fn & object<br>`170_TS_Part3.ts` – `void` vs `never` return types<br>`171_IQ.ts` – interview Q: typed test helper functions<br>`172_IQ.ts` – interview Q: filter failed status codes from `number[]` |
 | [chapter_23_Interfaces](chapter_23_Interfaces/) | Interfaces | `173_Interface.ts` – `interface Testcase` (`id`, `name`, `status`, `duration`) to type test case objects<br>`174_InterfaceWithOptionalProp.ts` – optional `?` properties<br>`175_InterfaceWithReadonlyProp.ts` – `readonly` vs optional properties<br>`176_InterfaceWithReadonlyProp.ts` – `readonly` property holding a `readonly` array<br>`177_InterfaceWithMethods.ts` – method signatures for a calculator object<br>`178_Hooks.ts` – function-type interface for before/after test hooks<br>`179_BugReport.ts` – typed bug report objects with a `string[]` of steps<br>`180_RealExample.ts` – page interfaces that `extends` a `BasePage`<br>`181_Interface_Class.ts` – class that `implements` an interface |
 | [chapter_24_Enum](chapter_24_Enum/) | Enums | `182_Enum.ts` – string enum for test status<br>`183_Enum.ts` – numeric enum, string enum for environment URLs, merged enum declarations<br>`184_Enum_Fn.ts` – enum as a function parameter type (HTTP methods)<br>`185_Enum.ts` – `switch` on a `Browser` enum to launch a browser |
+| [chapter_25_Generics](chapter_25_Generics/) | Generics | `186_Generics_Fn.ts` – generic function `<T>` vs a fixed `string` parameter<br>`187_Generic_Fn.ts` – get first item of a `T[]`, non-null assertion `!`<br>`188_Generics_Class.ts` – generic `TestDataStorage<T>` class<br>`189_Generic_API.ts` – wrap API responses with a generic return type<br>`190_Generics_Interface.ts` – generic `APIResponse<T>` interface |
+| [chapter_26_Typescript_Private_Protectected_Public](chapter_26_Typescript_Private_Protectected_Public/) | Access modifiers | `191_Public_Protected_Private.ts` – `public`, `private`, `protected` members in an API client<br>`192_PageObjectModel.ts` – `protected` base page members used by `LoginPage` |
 
 ## Extras
 
@@ -52,6 +54,7 @@ node chapter_01_Basics/03_JS_Verify_setup.js
 node chapter_01_Basics/01_Basics.js
 node chapter_22_Typescript_Basics/167_Welcome.ts  # Node 23.6+ runs .ts directly
 node chapter_23_Interfaces/173_Interface.ts
+node chapter_26_Typescript_Private_Protectected_Public/192_PageObjectModel.ts
 ```
 
 Node's built-in TypeScript support only strips types, so files that use `enum` (chapter 24) need to be compiled first. This needs the TypeScript compiler (`npm install -g typescript`):
